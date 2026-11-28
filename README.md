@@ -1,5 +1,16 @@
 # NeurowellCA
 
+## Screenshots
+
+### AI Chat
+![Chat](demo/demo_chat.jpeg)
+
+### Assessments
+![Assessment](demo/demo_assessment.jpeg)
+
+### Games & Exercises
+![Games and exercises](demo/demo_games_exercises.jpeg)
+
 NeurowellCA is a mental health support platform with:
 
 - FastAPI backend
